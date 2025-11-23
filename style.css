@@ -1,0 +1,35 @@
+body{
+    background-color: aqua;
+}
+
+h1{
+    text-align: center;
+    font-family: "Honk", system-ui;
+}
+
+img{
+    height: 300px;
+    width: 200px;
+    margin-left: 625px;
+    border: 5px solid red;
+}
+
+
+#second{
+    color:rgb(78, 6, 245);
+}
+
+#button{
+    margin-left: 600px;
+    margin-top:50px;
+    background-color:greenyellow;
+    border: 5px solid black;
+    border-radius: 3px;
+  
+}
+
+#button:hover{
+    height: 50px;
+    width: 500px;
+    margin-left:515px;
+}
